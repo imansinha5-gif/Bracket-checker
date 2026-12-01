@@ -1,0 +1,2 @@
+def f(data):
+    return {k: [x * (y + 1) for x in data] for k, y in data.items()}
