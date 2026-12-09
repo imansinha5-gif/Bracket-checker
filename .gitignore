@@ -6,4 +6,7 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+<<<<<<< HEAD
 .env
+=======
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08

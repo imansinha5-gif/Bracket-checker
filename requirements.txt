@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Flask>=3.0,<4.0
 gunicorn>=22.0,<24.0
+=======
+streamlit>=1.30
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08

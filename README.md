@@ -2,7 +2,11 @@
 
 A small Python project that uses a **stack** to check whether brackets such as `( ) [ ] { }` are balanced, and tells you exactly **where** the first problem is.
 
+<<<<<<< HEAD
 ![python](https://img.shields.io/badge/python-3.8%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![deps](https://img.shields.io/badge/core%20library-no%20dependencies-brightgreen)
+=======
+![python](https://img.shields.io/badge/python-3.8%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![deps](https://img.shields.io/badge/dependencies-none-brightgreen)
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08
 
 ## Features
 
@@ -11,6 +15,7 @@ A small Python project that uses a **stack** to check whether brackets such as `
 - Reports the exact index of the error and points to it with a caret
 - Step-by-step `--trace` mode that shows the stack after every bracket (great for learning)
 - Check a string, a file, or use interactive mode
+<<<<<<< HEAD
 - **Flask web app** (HTML/JS frontend + JSON API in one service) that animates every push/pop of the stack (step slider, play button, trace table)
 - Custom bracket pairs (for example `<` `>`)
 - Unit tests using only the standard library
@@ -25,10 +30,28 @@ python app.py                 # dev server at http://localhost:5000
 gunicorn app:app              # production-style server at http://localhost:8000
 ```
 
+=======
+- **Streamlit web app** that animates every push/pop of the stack (step slider, play button, trace table)
+- Custom bracket pairs (for example `<` `>`)
+- Unit tests using only the standard library
+
+## Web app (Streamlit)
+
+An interactive app that shows the whole process: the input text with the current character highlighted, the stack drawn as it changes, a plain-English explanation of each step, and a full trace table.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Then open http://localhost:8501.
+
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08
 - Pick an example from the sidebar or type your own text
 - Drag the **Step** slider, or press **Play animation**
 - Green = push, blue = pop, red = error
 
+<<<<<<< HEAD
 ### API
 
 `POST /api/check` with JSON `{"text": "([)]"}` returns `balanced`, `reason`, `error_index` and the list of `steps`. `GET /health` returns `{"status": "ok"}`.
@@ -45,6 +68,15 @@ gunicorn app:app              # production-style server at http://localhost:8000
 4. Click **Create Web Service**. Your app will be live at `https://<name>.onrender.com`.
 
 Note: on the free plan the service sleeps after inactivity, so the first request can take about a minute.
+=======
+### Deploy it free on Streamlit Community Cloud
+
+1. Push this repository to GitHub (public).
+2. Go to https://share.streamlit.io and sign in with GitHub.
+3. Click **Create app**, choose this repository, branch `main`, and main file path `app.py`.
+4. Click **Deploy**. Streamlit installs `requirements.txt` automatically.
+5. Copy the app URL and add it to the top of this README.
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08
 
 ## Command-line usage
 
@@ -152,6 +184,7 @@ bracket-checker/
 │   ├── stack.py         # Stack data structure
 │   ├── checker.py       # check(), is_balanced(), trace(), steps()
 │   └── cli.py           # command-line interface
+<<<<<<< HEAD
 ├── templates/
 │   └── index.html       # frontend page
 ├── static/
@@ -165,6 +198,14 @@ bracket-checker/
 ├── tests/
 │   ├── test_checker.py
 │   └── test_app.py
+=======
+├── .streamlit/
+│   └── config.toml      # Streamlit theme/settings
+├── app.py               # Streamlit web app
+├── requirements.txt     # streamlit
+├── tests/
+│   └── test_checker.py
+>>>>>>> 1ed94eb3ce3cf2189dac69407904edcc5201ad08
 ├── examples/
 │   └── sample.txt
 ├── README.md
